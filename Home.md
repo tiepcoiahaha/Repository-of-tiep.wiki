@@ -10,7 +10,7 @@
    <link rel="stylesheet" href="1.css">
 </head>
 <body>
-    <p> hello mấy thằng ảo tưởng</p>
+    <p> hello mấy ngáo tình</p>
     <div class="red">
         <form name="color" method="POST" action="123.php">
              
